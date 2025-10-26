@@ -1,0 +1,5152 @@
+Cél: https://google-gruyere.appspot.com
+Dátum: 20250828_161717
+Összes riasztás: 994 (High: 10, Medium: 220, Low: 304, Informational: 460)
+
+[High] Cross Site Scripting (Reflected) - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=%3C%2Fh2%3E%3CscrIpt%3Ealert%281%29%3B%3C%2FscRipt%3E%3Ch2%3E
+  Evidence: </h2><scrIpt>alert(1);</scRipt><h2>
+  Param: uid
+  Attack: </h2><scrIpt>alert(1);</scRipt><h2>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (Reflected) - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=%3C%2Fh2%3E%3CscrIpt%3Ealert%281%29%3B%3C%2FscRipt%3E%3Ch2%3E
+  Evidence: </h2><scrIpt>alert(1);</scRipt><h2>
+  Param: uid
+  Attack: </h2><scrIpt>alert(1);</scRipt><h2>
+  CWE: 79
+  WASC: 8
+
+[High] SQL Injection - SQLite - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  Evidence: The query time is controllable using parameter value [case randomblob(100000000) when not null then 1 else 1 end ], which caused the request to take [478] milliseconds, parameter value [case randomblob(1000000000) when not null then 1 else 1 end ], which caused the request to take [497] milliseconds, when the original unmodified query with value [brie] took [396] milliseconds.
+  Param: uid
+  Attack: case randomblob(100000000) when not null then 1 else 1 end 
+  CWE: 89
+  WASC: 19
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[High] Cross Site Scripting (DOM Based) - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login?pw=ZAP&uid=%3Cscript%3Ealert(5397)%3C/script%3E
+  Param: uid
+  Attack: <script>alert(5397)</script>
+  CWE: 79
+  WASC: 8
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part1
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/4
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/0
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part5
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part4
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/2
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/0
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/4
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part1
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/1
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part3
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/1
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/6
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/5
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/6
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part4
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part5
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part2
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?gruyere.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?gtl.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part3
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?gruyere.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/8
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/5
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?gtl.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?sanitize.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/8
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?data.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/3
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?data.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/3
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?sanitize.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/start
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/start
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/7
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/9
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/7
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/9
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/data.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/data.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/static/codeindex/html
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/sanitize.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/static/codeindex.html
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/sanitize.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/gtl.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/error.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/static/codeindex.html
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/gruyere.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/error.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/gtl.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/home.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/lib.js
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/lib.js
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/home.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/secret.txt
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/gruyere.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/secret.txt
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/base.css
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/base.css
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/login.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/login.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=cheddar
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login?pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=cheddar
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login?pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/123
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/123
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/static/codeindex
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=cheddar
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Absence of Anti-CSRF Tokens - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Evidence: <form method='post' enctype='multipart/form-data' action='/384085660916668731658868907086723445147/upload2'>
+  CWE: 352
+  WASC: 9
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=cheddar
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2?upload_file=test_file.txt
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2?upload_file=test_file.txt
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Absence of Anti-CSRF Tokens - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload.gtl
+  Evidence: <form method='post' enctype='multipart/form-data' action='/652143979065478945788711275081778138051/upload2'>
+  CWE: 352
+  WASC: 9
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newsnippet.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=brie
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newsnippet.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=brie
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=cheddar
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=cheddar
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newsnippet.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newsnippet.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Absence of Anti-CSRF Tokens - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload.gtl
+  Evidence: <form method='post' enctype='multipart/form-data' action='/542551100018005789205206093958369095302/upload2'>
+  CWE: 352
+  WASC: 9
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload2
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=brie
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=cheddar
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=brie
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=cheddar
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login?pw=ZAP&uid=ZAP
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login?pw=ZAP&uid=ZAP
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/sitemap.xml
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/cheese_b.png
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere-78.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere-78.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/cheese_bw.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/cheese_b.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/robots.txt
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/cheese_bw.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codelab.css
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/cheese_w.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/codelab.css
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/robots.txt
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/%C9%A1ru%CB%90%CB%88j%C9%9B%C9%99r/
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/cheese_w.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/2
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/4
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/0
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/0
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/4
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/1
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/1
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part1
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/6
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/6
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part1
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/resetbutton
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/5
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?gtl.py
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?gruyere.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?gtl.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/5
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?gruyere.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part4
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part5
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/start.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/closed.gif
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part2
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part5
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/8
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/8
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part3
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part4
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?data.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?data.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/closed.gif
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/gruyere-code.zip
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/3
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/gruyere-code.zip
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part3
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/3
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?sanitize.py
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/Applications/Google%5C
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?sanitize.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/opt/google/chrome/google-chrome
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/secret.txt
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/etc.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere-40.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere-40.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere-badge.png
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere-badge.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/start
+  Evidence: set-cookie: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: 1004
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/gruyere-code.zip.
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/start
+  Evidence: set-cookie: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: 1275
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/quitserver
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/start
+  Evidence: set-cookie: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/gtl.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/*
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/x
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/start
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/quit
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/9
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/9
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/quitserver.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/deletesnippet
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/7
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/start
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/7
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/secret.txt.
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/,
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codeindex/html
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/data.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/data.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/sanitize.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/sanitize.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codeindex.html
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/codeindex.html
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/error.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/error.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/gtl.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/home.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/home.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/gtl.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/secret.txt
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/secret.txt
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/base.css
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/gruyere.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/base.css
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/login.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/gruyere.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/login.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=cheddar
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login?pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login?pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=cheddar
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/123
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/123
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/Applications
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/opt/google
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/opt/google/chrome
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/opt
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codeindex
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/%C9%A1ru%CB%90%CB%88j%C9%9B%C9%99r
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=cheddar
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=cheddar
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  CWE: 319
+  WASC: 15
+
+[Low] Big Redirect Detected (Potential Sensitive Information Leak) - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  CWE: 201
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2?upload_file=test_file.txt
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2?upload_file=test_file.txt
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newsnippet.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newsnippet.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=brie
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=brie
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Big Redirect Detected (Potential Sensitive Information Leak) - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newsnippet2?snippet
+  CWE: 201
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=cheddar
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=cheddar
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newsnippet.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newsnippet.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload2
+  CWE: 319
+  WASC: 15
+
+[Low] Big Redirect Detected (Potential Sensitive Information Leak) - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newsnippet2?snippet
+  CWE: 201
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=brie
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1004
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=brie
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=cheddar
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=cheddar
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 1275
+  WASC: 13
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: set-cookie: GRUYERE
+  Param: GRUYERE
+  CWE: 614
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login?pw=ZAP&uid=ZAP
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login?pw=ZAP&uid=ZAP
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/
+  CWE: 436
+  WASC: 15
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/
+  Evidence: <A name="0__hackers"></A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_b.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-78.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/robots.txt
+  Evidence: public, max-age=600
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/robots.txt
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_bw.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_w.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/codelab.css
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part1
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/2
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/4
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/0
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part1
+  CWE: 436
+  WASC: 15
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com
+  Evidence: <A name="0__hackers"></A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part1
+  Evidence: <A name="1__setup"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/1
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part5
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part4
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/6
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part4
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part2
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part5
+  CWE: 436
+  WASC: 15
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part2
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/5
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part3
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part3
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?gruyere.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?gtl.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part5
+  Evidence: <A name="5__configuration_vulnerabilities"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part4
+  Evidence: <A name="4__path_traversal"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/closed.gif
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/8
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part2
+  Evidence: <A name="2__cross_site_scripting"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part3
+  Evidence: <A name="3__client_state_manipulation"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?data.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/3
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?sanitize.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/start
+  Evidence: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/start
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/7
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/9
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/data.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/sanitize.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/static/codeindex.html
+  Evidence: public, max-age=600
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/gtl.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/error.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/home.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/code/resources/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/gruyere.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/secret.txt
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/login.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("384085660916668731658868907086723445147", "brie")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: GRUYERE
+  Param: GRUYERE
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Evidence: <a class='button' onclick='_refreshHome("384085660916668731658868907086723445147")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=cheddar
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/login?pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=cheddar
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("384085660916668731658868907086723445147", "cheddar")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: pw
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: uid
+  CWE: 565
+  WASC: 20
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/lib.js
+  Evidence: Age: 2808
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/123
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/gruyere-code.zip
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-badge.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-40.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/codeindex.html
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=cheddar
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("384085660916668731658868907086723445147", "ZAP")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=cheddar
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("652143979065478945788711275081778138051", "cheddar")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Evidence: <a class='button' onclick='_refreshHome("652143979065478945788711275081778138051")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl?uid=brie
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("652143979065478945788711275081778138051", "brie")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Evidence: <a class='button' onclick='_refreshHome("384085660916668731658868907086723445147")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: GRUYERE
+  Param: GRUYERE
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: pw
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: uid
+  CWE: 565
+  WASC: 20
+
+[Informational] GET for POST - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  Evidence: GET https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2?upload_file=test_file.txt HTTP/1.1
+  CWE: 16
+  WASC: 20
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/editprofile.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/feed.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/quitserver.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/saveprofile?action=update&is_admin=True&uid=username
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/123/RESET.
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/logout
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid=brie
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload.gtl
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/newsnippet2?snippet
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/652143979065478945788711275081778138051
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Trident/7.0; rv:11.0) like Gecko
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3739.0 Safari/537.36 Edg/75.0.109.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: msnbot/1.1 (+http://search.msn.com/msnbot.htm)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; U; CPU iPhone OS 3_0 like Mac OS X; en-us) AppleWebKit/528.18 (KHTML, like Gecko) Version/4.0 Mobile/7A341 Safari/528.16
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (iPhone; CPU iPhone OS 8_0_2 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12A366 Safari/600.1.4
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/91.0
+  CWE: 0
+  WASC: 0
+
+[Informational] User Agent Fuzzer - https://google-gruyere.appspot.com/start
+  Param: Header User-Agent
+  Attack: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36
+  CWE: 0
+  WASC: 0
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/lib.js
+  Evidence: Age: 5880
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/lib.js
+  Evidence: Age: 3071
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/upload2?upload_file=test_file.txt
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("384085660916668731658868907086723445147", "")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Evidence: GRUYERE
+  Param: GRUYERE
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Evidence: <a class='button' onclick='_refreshHome("652143979065478945788711275081778138051")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: pw
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/login?pw=ZAP&uid=ZAP
+  Param: uid
+  CWE: 565
+  WASC: 20
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/snippets.gtl?uid
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("384085660916668731658868907086723445147", "")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/logout
+  Evidence: <a class='button' onclick='_refreshHome("652143979065478945788711275081778138051")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/newsnippet.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=brie
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=brie
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("542551100018005789205206093958369095302", "brie")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("652143979065478945788711275081778138051", "ZAP")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/
+  Evidence: <a class='button' onclick='_refreshHome("542551100018005789205206093958369095302")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Evidence: GRUYERE
+  Param: GRUYERE
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=cheddar
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: GRUYERE
+  Param: GRUYERE
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl?uid=cheddar
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("542551100018005789205206093958369095302", "cheddar")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/upload.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/newsnippet.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("542551100018005789205206093958369095302", "ZAP")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Evidence: <a class='button' onclick='_refreshHome("542551100018005789205206093958369095302")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: pw
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: uid
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Param: pw
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/login?pw=ZAP&uid=ZAP
+  Param: uid
+  CWE: 565
+  WASC: 20
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/logout
+  Evidence: <a class='button' onclick='_refreshHome("542551100018005789205206093958369095302")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/robots.txt
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/384085660916668731658868907086723445147/lib.js
+  Evidence: Age: 5915
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/lib.js
+  Evidence: Age: 33
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/lib.js
+  Evidence: Age: 3106
+  CWE: 525
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/snippets.gtl
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("542551100018005789205206093958369095302", "")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/upload2
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/652143979065478945788711275081778138051/snippets.gtl
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("652143979065478945788711275081778138051", "")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/gruyere-code.zip
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/codelab.css
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_w.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-78.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/codeindex.html
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_b.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_bw.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/closed.gif
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-40.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-badge.png
+  Evidence: Age: 35
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/542551100018005789205206093958369095302/saveprofile?action=update&color=%23ffffff&icon=ZAP&name=ZAP&oldpw=ZAP&private_snippet&pw=ZAP&web_site=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/
+  Evidence: <a class='button' onclick='_refreshHome("591463495013701073192819460917166761568")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: GRUYERE
+  Param: GRUYERE
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=brie
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=cheddar
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=brie
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("591463495013701073192819460917166761568", "brie")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/snippets.gtl?uid=cheddar
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("591463495013701073192819460917166761568", "cheddar")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: pw
+  CWE: 565
+  WASC: 20
+
+[Informational] Cookie Poisoning - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/saveprofile?action=new&is_author=True&pw=ZAP&uid=ZAP
+  Param: uid
+  CWE: 565
+  WASC: 20
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/591463495013701073192819460917166761568/login?pw=ZAP&uid=ZAP
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+

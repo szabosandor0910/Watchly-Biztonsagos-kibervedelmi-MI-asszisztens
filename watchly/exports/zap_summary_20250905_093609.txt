@@ -1,0 +1,1735 @@
+Cél: https://google-gruyere.appspot.com
+Dátum: 20250905_093609
+Összes riasztás: 364 (High: 0, Medium: 117, Low: 162, Informational: 85)
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part1
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part4
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part3
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?gtl.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/part5
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?data.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?gruyere.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?gtl.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?data.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?gruyere.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?sanitize.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part1
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part2
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?sanitize.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part3
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part5
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/part4
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/start
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/0
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/1
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/1
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/start
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/0
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/3
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/4
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/3
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/4
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/2
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/6
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/2
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/6
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/5
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/9
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/5
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/9
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/8
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/8
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/7
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/7
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/static/codeindex/html
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/sanitize.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/data.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/static/codeindex.html
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/sanitize.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/static/codeindex.html
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/data.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/gtl.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/error.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/home.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/error.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/gtl.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/gruyere.py
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/home.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/gruyere.py
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/secret.txt
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/login.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/lib.js
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/base.css
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/secret.txt
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/base.css
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/login.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/lib.js
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/newaccount.gtl
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/login
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=cheddar
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/login
+  CWE: 693
+  WASC: 15
+
+[Medium] Missing Anti-clickjacking Header - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=brie
+  Param: x-frame-options
+  CWE: 1021
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/newaccount.gtl
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=cheddar
+  CWE: 693
+  WASC: 15
+
+[Medium] Content Security Policy (CSP) Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=brie
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/sitemap.xml
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/cheese_bw.png
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/cheese_w.png
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/cheese_b.png
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere-78.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/cheese_w.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codelab.css
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/codelab.css
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/cheese_bw.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere-78.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/cheese_b.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/%C9%A1ru%CB%90%CB%88j%C9%9B%C9%99r/
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/robots.txt
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/robots.txt
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?gtl.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?gtl.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?data.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?data.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?gruyere.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?gruyere.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part1
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part1
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?sanitize.py
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/gruyere-code.zip
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?sanitize.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/gruyere-code.zip
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part3
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part2
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part3
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part4
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/closed.gif
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/closed.gif
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part4
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/part5
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/start.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/1
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/gruyere-code.zip.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/1
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/part5
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Cookie No HttpOnly Flag - https://google-gruyere.appspot.com/start
+  Evidence: set-cookie: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: 1004
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/0
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/3
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/3
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/etc.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/deletesnippet
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie without SameSite Attribute - https://google-gruyere.appspot.com/start
+  Evidence: set-cookie: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: 1275
+  WASC: 13
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/4
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/0
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/2
+  CWE: 319
+  WASC: 15
+
+[Low] Cookie Without Secure Flag - https://google-gruyere.appspot.com/start
+  Evidence: set-cookie: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: 614
+  WASC: 13
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/4
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/6
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/x
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/*
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/resetbutton
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/6
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/start
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/5
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/5
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/2
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/start
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/secret.txt
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/9
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/9
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/,
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere-40.png
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere-40.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/8
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/8
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/7
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/7
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/secret.txt.
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/quit
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/gruyere-badge.png
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/quitserver
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/quitserver.
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/gruyere-badge.png
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/gtl.py
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/Applications/Google%5C
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/opt/google/chrome/google-chrome
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codeindex/html
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/static/codeindex.html
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/static/codeindex.html
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/sanitize.py
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/data.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/data.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/sanitize.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/error.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/error.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/home.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/home.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/gtl.py
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/gtl.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/gruyere.py
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/gruyere.py
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/login.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/secret.txt
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/login.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/secret.txt
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/base.css
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/base.css
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/login
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/login
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/lib.js
+  CWE: 319
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/newaccount.gtl
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/lib.js
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/newaccount.gtl
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=cheddar
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=cheddar
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Low] Strict-Transport-Security Header Not Set - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=brie
+  CWE: 319
+  WASC: 15
+
+[Low] X-Content-Type-Options Header Missing - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=brie
+  Param: x-content-type-options
+  CWE: 693
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/
+  CWE: 436
+  WASC: 15
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/
+  Evidence: <A name="0__hackers"></A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_w.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere-78.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_b.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/cheese_bw.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/codelab.css
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/gruyere.png
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/robots.txt
+  Evidence: public, max-age=600
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?gtl.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?data.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?gruyere.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part1
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part5
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com
+  Evidence: <A name="0__hackers"></A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part3
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?sanitize.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/feed.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part1
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part4
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part4
+  CWE: 436
+  WASC: 15
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part5
+  CWE: 436
+  WASC: 15
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/part2
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part3
+  CWE: 436
+  WASC: 15
+
+[Informational] Charset Mismatch (Header Versus Meta Content-Type Charset) - https://google-gruyere.appspot.com/part2
+  CWE: 436
+  WASC: 15
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part1
+  Evidence: <A name="1__setup"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part2
+  Evidence: <A name="2__cross_site_scripting"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part3
+  Evidence: <A name="3__client_state_manipulation"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part4
+  Evidence: <A name="4__path_traversal"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/home.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/error.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/part5
+  Evidence: <A name="5__configuration_vulnerabilities"> </A>
+  CWE: -1
+  WASC: -1
+
+[Informational] Retrieved from Cache - https://google-gruyere.appspot.com/static/closed.gif
+  Evidence: Age: 0
+  CWE: 525
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/1
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/manage.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/0
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/start
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/dump.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/3
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/4
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resources/menubar.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/2
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/?resoources/dump.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/6
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/5
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/9
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/start
+  Evidence: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/8
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/7
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/sanitize.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/static/codeindex.html
+  Evidence: public, max-age=600
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/data.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Session Management Response Identified - https://google-gruyere.appspot.com/start
+  Evidence: GRUYERE_ID
+  Param: GRUYERE_ID
+  CWE: -1
+  WASC: -1
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/gtl.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/error.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/home.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/editprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/dump.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/manage.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/feed.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/gruyere.py
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/menubar.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/secret.txt
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/upload.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/login.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/snippets.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/showprofile.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/upload2.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/newsnippet.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/code/resources/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/code/resources/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/newaccount.gtl
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/login
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/
+  Evidence: <a class='button' onclick='_refreshHome("352720323751581255888578899884486151467")' href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Information Disclosure - Suspicious Comments - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/lib.js
+  Evidence: user
+  CWE: 615
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=cheddar
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Re-examine Cache-control Directives - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=brie
+  Evidence: no-cache
+  Param: cache-control
+  CWE: 525
+  WASC: 13
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=cheddar
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("352720323751581255888578899884486151467", "cheddar")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+
+[Informational] Modern Web Application - https://google-gruyere.appspot.com/352720323751581255888578899884486151467/snippets.gtl?uid=brie
+  Evidence: <a class='button'
+  onclick='_refreshSnippets("352720323751581255888578899884486151467", "brie")'
+  href='#'>Refresh</a>
+  CWE: -1
+  WASC: -1
+

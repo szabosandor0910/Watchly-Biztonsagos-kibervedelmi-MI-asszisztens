@@ -1,0 +1,29 @@
+[
+  {
+    "alert": "macOS 15.x < 15.6.1 (124927)",
+    "confidence": "High",
+    "description": "host: 192.168.1.106 • port: 0/tcp • family: MacOS X Local Security Checks\n\nThe remote host is missing a macOS update that fixes a vulnerability",
+    "id": "dc6cb76dc2d7",
+    "risk": "High",
+    "solution": "Upgrade to macOS 15.6.1 or later.",
+    "url": "https://Szabo-Mac-mini.local/"
+  },
+  {
+    "alert": "MCP JSON Config Detected (macOS)",
+    "confidence": "Low",
+    "description": "host: 192.168.1.106 • port: 0/tcp • family: MacOS X Local Security Checks\n\nKnown MCP JSON config files were detected on the remote macOS host.",
+    "id": "0070fd5ac033",
+    "risk": "Informational",
+    "solution": "Review and secure these files as appropriate.",
+    "url": "https://Szabo-Mac-mini.local/"
+  },
+  {
+    "alert": "macOS 15.x < 15.6 Multiple Vulnerabilities (124149)",
+    "confidence": "High",
+    "description": "host: 192.168.1.106 • port: 0/tcp • family: MacOS X Local Security Checks\n\nThe remote host is missing a macOS update that fixes multiple vulnerabilities",
+    "id": "6dd046ca7b71",
+    "risk": "High",
+    "solution": "Upgrade to macOS 15.6 or later.",
+    "url": "https://Szabo-Mac-mini.local/"
+  }
+]
